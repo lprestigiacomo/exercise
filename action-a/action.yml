@@ -1,0 +1,12 @@
+name: "Hello world action"
+description: "Print a greeting using MY_NAME input"
+inputs:
+  MY_NAME:
+    description: "Name to greet"
+    required: true
+runs:
+  using: "composite"
+  steps:
+    - name: Print greeting
+      shell: bash
+      run: echo "Hello ${{ inputs.MY_NAME }}"
